@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 328" role="img" aria-labelledby="tt td">
-  <title id="tt">Release timeline — 101 releases in 28 days</title>
-  <desc id="td">One horizontal lane per project, ordered by release count. Each dot is a published release, positioned by date across the last 28 days. yTies: 85, yPulse: 6, yLookbook: 5, yCarto: 3, yAtlas: 2.</desc>
+  <title id="tt">Release timeline — 102 releases in 28 days</title>
+  <desc id="td">One horizontal lane per project, ordered by release count. Each dot is a published release, positioned by date across the last 28 days. yTies: 85, yPulse: 7, yLookbook: 5, yCarto: 3, yAtlas: 2.</desc>
   <rect width="1200" height="328" rx="18" fill="#0c0c0f"/>
   <rect x="0.75" y="0.75" width="1198.5" height="326.5" rx="17.25" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
 
   <text x="56" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="24" font-weight="600" fill="#fafafa">Shipping cadence</text>
-  <text x="1144" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#8a8a93">101 releases &#183; last 28 days</text>
+  <text x="1144" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#8a8a93">102 releases &#183; last 28 days</text>
   <line x1="56" y1="62" x2="1144" y2="62" stroke="#ffffff" stroke-opacity="0.08"/>
 
   <line x1="247.0" y1="78" x2="247.0" y2="250" stroke="#ffffff" stroke-opacity="0.06"/>
@@ -24,8 +24,8 @@
   <line x1="247" y1="126" x2="1144" y2="126" stroke="#ffffff" stroke-opacity="0.05"/>
   <circle cx="64" cy="126" r="5" fill="#ef4444"/>
   <text x="80" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yPulse</text>
-  <text x="221" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">6</text>
-<circle cx="247.0" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.62 · 2026-11-10</title></circle><circle cx="247.0" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.63 · 2026-11-10</title></circle><circle cx="247.0" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.64 · 2026-11-10</title></circle><circle cx="247.0" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.65 · 2026-11-10</title></circle><circle cx="247.0" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.66 · 2026-11-10</title></circle><circle cx="313.4" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.67 · 2026-11-12</title></circle>
+  <text x="221" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">7</text>
+<circle cx="247.0" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.62 · 2026-11-10</title></circle><circle cx="247.0" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.63 · 2026-11-10</title></circle><circle cx="247.0" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.64 · 2026-11-10</title></circle><circle cx="247.0" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.65 · 2026-11-10</title></circle><circle cx="247.0" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.66 · 2026-11-10</title></circle><circle cx="313.4" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.67 · 2026-11-12</title></circle><circle cx="1144.0" cy="126" r="6" fill="#ef4444" fill-opacity="0.9"><title>yPulse v0.5.68 · 2026-12-07</title></circle>
   <line x1="247" y1="160" x2="1144" y2="160" stroke="#ffffff" stroke-opacity="0.05"/>
   <circle cx="64" cy="160" r="5" fill="#8a8a93"/>
   <text x="80" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yLookbook</text>
