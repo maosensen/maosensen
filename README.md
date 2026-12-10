@@ -17,17 +17,17 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## Shipping cadence
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 75 releases across 5 projects in the last 28 days, one lane per project.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 76 releases across 5 projects in the last 28 days, one lane per project.">
 </p>
 
-**75 releases in the last 28 days**, across 5 projects — 8 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**76 releases in the last 28 days**, across 5 projects — 10 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
 | Project | Tags | Latest | Commits 7d | Main language |
 |---|---|---|---|---|
+| [yStage](https://github.com/maosensen/yStage) | `tool` | `v2.18.1` | 5 | TypeScript |
 | [yTies](https://github.com/maosensen/yTies) | `game` `content` | `v0.1.121` | 5 | TypeScript |
-| [yStage](https://github.com/maosensen/yStage) | `tool` | `v2.18.0` | 3 | TypeScript |
 
 ## What it's made of
 
