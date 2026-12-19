@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 328" role="img" aria-labelledby="tt td">
-  <title id="tt">Release timeline — 46 releases in 28 days</title>
-  <desc id="td">One horizontal lane per project, ordered by release count. Each dot is a published release, positioned by date across the last 28 days. yTies: 34, yLookbook: 6, yStage: 3, yPulse: 2, zzzUI: 1.</desc>
-  <rect width="1200" height="328" rx="18" fill="#0c0c0f"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="326.5" rx="17.25" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 362" role="img" aria-labelledby="tt td">
+  <title id="tt">Release timeline — 47 releases in 28 days</title>
+  <desc id="td">One horizontal lane per project, ordered by release count. Each dot is a published release, positioned by date across the last 28 days. yTies: 34, yLookbook: 6, yStage: 3, yPulse: 2, zzzUI: 1, yCityLens: 1.</desc>
+  <rect width="1200" height="362" rx="18" fill="#0c0c0f"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="360.5" rx="17.25" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
 
   <text x="56" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="24" font-weight="600" fill="#fafafa">Shipping cadence</text>
-  <text x="1144" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#8a8a93">46 releases &#183; last 28 days</text>
+  <text x="1144" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#8a8a93">47 releases &#183; last 28 days</text>
   <line x1="56" y1="62" x2="1144" y2="62" stroke="#ffffff" stroke-opacity="0.08"/>
 
-  <line x1="247.0" y1="78" x2="247.0" y2="250" stroke="#ffffff" stroke-opacity="0.06"/>
+  <line x1="247.0" y1="78" x2="247.0" y2="284" stroke="#ffffff" stroke-opacity="0.06"/>
   <text x="247.0" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#6e6e77">11-22</text>
-  <line x1="479.6" y1="78" x2="479.6" y2="250" stroke="#ffffff" stroke-opacity="0.06"/>
+  <line x1="479.6" y1="78" x2="479.6" y2="284" stroke="#ffffff" stroke-opacity="0.06"/>
   <text x="479.6" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#6e6e77">11-29</text>
-  <line x1="712.1" y1="78" x2="712.1" y2="250" stroke="#ffffff" stroke-opacity="0.06"/>
+  <line x1="712.1" y1="78" x2="712.1" y2="284" stroke="#ffffff" stroke-opacity="0.06"/>
   <text x="712.1" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#6e6e77">12-06</text>
-  <line x1="944.7" y1="78" x2="944.7" y2="250" stroke="#ffffff" stroke-opacity="0.06"/>
+  <line x1="944.7" y1="78" x2="944.7" y2="284" stroke="#ffffff" stroke-opacity="0.06"/>
   <text x="944.7" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#6e6e77">12-13</text>
   <line x1="247" y1="92" x2="1144" y2="92" stroke="#ffffff" stroke-opacity="0.05"/>
   <circle cx="64" cy="92" r="5" fill="#8a8a93"/>
@@ -41,6 +41,11 @@
   <text x="80" y="234" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">zzzUI</text>
   <text x="221" y="234" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">1</text>
 <circle cx="878.2" cy="228" r="6" fill="#8a8a93" fill-opacity="0.9"><title>zzzUI v0.3.0 · 2026-12-11</title></circle>
+  <line x1="247" y1="262" x2="1144" y2="262" stroke="#ffffff" stroke-opacity="0.05"/>
+  <circle cx="64" cy="262" r="5" fill="#8a8a93"/>
+  <text x="80" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yCityLens</text>
+  <text x="221" y="268" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">1</text>
+<circle cx="1144.0" cy="262" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCityLens v0.1.1 · 2026-12-19</title></circle>
 
-  <text x="56" y="304" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#6e6e77">one dot = one published release &#183; lane order by count &#183; hue matches the project across every surface</text>
+  <text x="56" y="338" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#6e6e77">one dot = one published release &#183; lane order by count &#183; hue matches the project across every surface</text>
 </svg>
