@@ -17,10 +17,10 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## Shipping cadence
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 54 releases across 8 projects in the last 28 days, one lane per project.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 55 releases across 8 projects in the last 28 days, one lane per project.">
 </p>
 
-**54 releases in the last 28 days**, across 8 projects — 278 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**55 releases in the last 28 days**, across 8 projects — 287 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
@@ -29,7 +29,7 @@ Everything below is generated every day from my own monitoring pipeline — the 
 | [yCanon](https://github.com/maosensen/yCanon) | `game` `tool` | `v0.1.12` | 112 | TypeScript |
 | [yLookbook](https://github.com/maosensen/yLookbook) | `ui` `looks` | `v0.3.1` | 57 | TypeScript |
 | [yPulse](https://github.com/maosensen/yPulse) | `meta` `pipeline` | `v0.5.71` | 46 | TypeScript |
-| [yCollections](https://github.com/maosensen/yCollections) | `tool` `knowledge` | `v0.2.3` | 36 | TypeScript |
+| [yCollections](https://github.com/maosensen/yCollections) | `tool` `knowledge` | `v0.2.4` | 45 | TypeScript |
 | [yCityLens](https://github.com/maosensen/yCityLens) | `three` `map` `film` | `v0.1.1` | 10 | Python |
 | [yTies](https://github.com/maosensen/yTies) | `game` `content` | `v0.1.124` | 10 | TypeScript |
 | [yStage](https://github.com/maosensen/yStage) | `tool` | `v2.19.0` | 6 | TypeScript |
@@ -68,7 +68,7 @@ Everything below is generated every day from my own monitoring pipeline — the 
 
 ## On the bench right now
 
-**21 features in progress** across yAnimationPlayground, yApis, yAtlas, yCrm, yGenshinColor, yGraphify, yPulse, yTemplate and yTies.
+**22 features in progress** across yAnimationPlayground, yApis, yAtlas, yCollections, yCrm, yGenshinColor, yGraphify, yPulse, yTemplate and yTies.
 
 ---
 
