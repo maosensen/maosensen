@@ -20,19 +20,20 @@ Everything below is generated every day from my own monitoring pipeline — the 
   <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 53 releases across 8 projects in the last 28 days, one lane per project.">
 </p>
 
-**53 releases in the last 28 days**, across 8 projects — 267 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**53 releases in the last 28 days**, across 8 projects — 247 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
 | Project | Tags | Latest | Commits 7d | Main language |
 |---|---|---|---|---|
-| [yCanon](https://github.com/maosensen/yCanon) | `game` `tool` | `v0.1.12` | 88 | TypeScript |
-| [yLookbook](https://github.com/maosensen/yLookbook) | `ui` `looks` | `v0.3.1` | 57 | TypeScript |
-| [yPulse](https://github.com/maosensen/yPulse) | `meta` `pipeline` | `v0.5.71` | 50 | TypeScript |
+| [yCanon](https://github.com/maosensen/yCanon) | `game` `tool` | `v0.1.12` | 61 | TypeScript |
+| [yPulse](https://github.com/maosensen/yPulse) | `meta` `pipeline` | `v0.5.72` | 47 | TypeScript |
 | [yCollections](https://github.com/maosensen/yCollections) | `tool` `knowledge` | `v0.2.4` | 45 | TypeScript |
+| [yLookbook](https://github.com/maosensen/yLookbook) | `ui` `looks` | `v0.3.1` | 43 | TypeScript |
+| [yyyUI](https://github.com/maosensen/yyyUI) | `ui` `design-system` `nextjs` | — | 30 | TypeScript |
 | [yCityLens](https://github.com/maosensen/yCityLens) | `three` `map` `film` | `v0.1.1` | 10 | Python |
-| [yTies](https://github.com/maosensen/yTies) | `game` `content` | `v0.1.124` | 10 | TypeScript |
 | [yStage](https://github.com/maosensen/yStage) | `tool` | `v2.19.0` | 6 | TypeScript |
+| [yTies](https://github.com/maosensen/yTies) | `game` `content` | `v0.1.124` | 4 | TypeScript |
 | [zzzUI](https://github.com/maosensen/zzzUI) | `ui` `design-system` `nextjs` | `v0.3.0` | 1 | TypeScript |
 | [yAssets](https://github.com/maosensen/yAssets) | `desktop` `tauri` | `v0.1.38` | 0 | TypeScript |
 | [yDesktopTemplate](https://github.com/maosensen/yDesktopTemplate) | `template` `tauri` | `v0.2.0` | 0 | TypeScript |
@@ -63,13 +64,13 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## What it's made of
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/stack.svg" width="100%" alt="Language composition across the matrix, TypeScript at 81.1 percent, with the technology tags used across the projects.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/stack.svg" width="100%" alt="Language composition across the matrix, TypeScript at 81.2 percent, with the technology tags used across the projects.">
 </p>
 
 ## On the bench right now
 
-**22 features in progress** across yAnimationPlayground, yApis, yAtlas, yCollections, yCrm, yGenshinColor, yGraphify, yPulse, yTemplate and yTies.
+**23 features in progress** across yAnimationPlayground, yApis, yAtlas, yCollections, yCrm, yGenshinColor, yGraphify, yPulse, yTemplate, yTies and yyyUI.
 
 ---
 
-*This page rebuilds itself every day from [yPulse](https://github.com/maosensen/yPulse), my own project-matrix monitor — the release history, the language split and the feature counts all come from snapshots it collects. Last built 2026-12-22.*
+*This page rebuilds itself every day from [yPulse](https://github.com/maosensen/yPulse), my own project-matrix monitor — the release history, the language split and the feature counts all come from snapshots it collects. Last built 2026-12-23.*
