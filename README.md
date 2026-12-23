@@ -20,17 +20,17 @@ Everything below is generated every day from my own monitoring pipeline — the 
   <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 63 releases across 14 projects in the last 28 days, one lane per project.">
 </p>
 
-**63 releases in the last 28 days**, across 14 projects — 311 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**63 releases in the last 28 days**, across 14 projects — 319 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
 | Project | Tags | Latest | Commits 7d | Main language |
 |---|---|---|---|---|
-| [yPulse](https://github.com/maosensen/yPulse) | `meta` `pipeline` | `v0.5.73` | 68 | TypeScript |
-| [yCanon](https://github.com/maosensen/yCanon) | `game` `tool` | `v0.1.12` | 61 | TypeScript |
+| [yPulse](https://github.com/maosensen/yPulse) | `meta` `pipeline` | `v0.5.73` | 71 | TypeScript |
+| [yCanon](https://github.com/maosensen/yCanon) | `game` `tool` | `v0.1.12` | 57 | TypeScript |
 | [yCollections](https://github.com/maosensen/yCollections) | `tool` `knowledge` | `v0.2.6` | 52 | TypeScript |
 | [yLookbook](https://github.com/maosensen/yLookbook) | `ui` `looks` | `v0.3.1` | 43 | TypeScript |
-| [yyyUI](https://github.com/maosensen/yyyUI) | `ui` `design-system` `nextjs` | — | 30 | TypeScript |
+| [yyyUI](https://github.com/maosensen/yyyUI) | `ui` `design-system` `nextjs` | — | 39 | TypeScript |
 | [yCityLens](https://github.com/maosensen/yCityLens) | `three` `map` `film` | `v0.1.1` | 10 | Python |
 | [yTemplate](https://github.com/maosensen/yTemplate) | `template` `nextjs` | `v0.2.8` | 9 | TypeScript |
 | [yBlocks](https://github.com/maosensen/yBlocks) | `ui` `blocks` | `v0.102.18` | 6 | TypeScript |
@@ -64,7 +64,7 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## What it's made of
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/stack.svg" width="100%" alt="Language composition across the matrix, TypeScript at 81.2 percent, with the technology tags used across the projects.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/stack.svg" width="100%" alt="Language composition across the matrix, TypeScript at 81.3 percent, with the technology tags used across the projects.">
 </p>
 
 ## On the bench right now
