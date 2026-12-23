@@ -17,10 +17,10 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## Shipping cadence
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 63 releases across 14 projects in the last 28 days, one lane per project.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 67 releases across 14 projects in the last 28 days, one lane per project.">
 </p>
 
-**63 releases in the last 28 days**, across 14 projects — 319 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**67 releases in the last 28 days**, across 14 projects — 329 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
@@ -28,15 +28,15 @@ Everything below is generated every day from my own monitoring pipeline — the 
 |---|---|---|---|---|
 | [yPulse](https://github.com/maosensen/yPulse) | `meta` `pipeline` | `v0.5.73` | 71 | TypeScript |
 | [yCanon](https://github.com/maosensen/yCanon) | `game` `tool` | `v0.1.12` | 57 | TypeScript |
-| [yCollections](https://github.com/maosensen/yCollections) | `tool` `knowledge` | `v0.2.6` | 52 | TypeScript |
+| [yCollections](https://github.com/maosensen/yCollections) | `tool` `knowledge` | `v0.2.7` | 54 | TypeScript |
 | [yLookbook](https://github.com/maosensen/yLookbook) | `ui` `looks` | `v0.3.1` | 43 | TypeScript |
 | [yyyUI](https://github.com/maosensen/yyyUI) | `ui` `design-system` `nextjs` | — | 39 | TypeScript |
+| [yTemplate](https://github.com/maosensen/yTemplate) | `template` `nextjs` | `v0.2.9` | 12 | TypeScript |
 | [yCityLens](https://github.com/maosensen/yCityLens) | `three` `map` `film` | `v0.1.1` | 10 | Python |
-| [yTemplate](https://github.com/maosensen/yTemplate) | `template` `nextjs` | `v0.2.8` | 9 | TypeScript |
+| [yCrmTemplate](https://github.com/maosensen/yCrmTemplate) | `template` `crm` `nextjs` | `v0.14.2` | 9 | TypeScript |
+| [yApis](https://github.com/maosensen/yApis) | `api` | `v0.2.15` | 7 | TypeScript |
 | [yBlocks](https://github.com/maosensen/yBlocks) | `ui` `blocks` | `v0.102.18` | 6 | TypeScript |
 | [yStage](https://github.com/maosensen/yStage) | `tool` | `v2.19.0` | 6 | TypeScript |
-| [yCrmTemplate](https://github.com/maosensen/yCrmTemplate) | `template` `crm` `nextjs` | `v0.14.1` | 6 | TypeScript |
-| [yApis](https://github.com/maosensen/yApis) | `api` | `v0.2.14` | 5 | TypeScript |
 | [yAgentKit](https://github.com/maosensen/yAgentKit) | `agent` `nextjs` | `v0.1.4` | 5 | TypeScript |
 | [yCrm](https://github.com/maosensen/yCrm) | `crm` `nextjs` `backend` | `v0.1.14` | 5 | TypeScript |
 | [yTies](https://github.com/maosensen/yTies) | `game` `content` | `v0.1.124` | 4 | TypeScript |
