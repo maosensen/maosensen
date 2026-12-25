@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 940" role="img" aria-labelledby="tt td">
-  <title id="tt">Release timeline — 105 releases in 28 days</title>
-  <desc id="td">One horizontal lane per project, ordered by release count. Each dot is a published release, positioned by date across the last 28 days. yCollections: 18, yCanon: 16, yLookbook: 12, yPulse: 10, yTies: 9, yStage: 5, yBlocks: 4, yTemplate: 3, yApis: 3, yCrmTemplate: 3, yCrm: 3, yIso: 3, yCarto: 3, zzzUI: 2, yAgentKit: 2, yyyUI: 2, yCityLens: 1, xxxUI: 1, yGenshinColor: 1, yPhotos: 1, yArcade: 1, yAnimationPlayground: 1, yPlotter: 1.</desc>
+  <title id="tt">Release timeline — 106 releases in 28 days</title>
+  <desc id="td">One horizontal lane per project, ordered by release count. Each dot is a published release, positioned by date across the last 28 days. yCollections: 18, yCanon: 16, yLookbook: 12, yPulse: 10, yTies: 9, yStage: 5, yBlocks: 4, yCarto: 4, yTemplate: 3, yApis: 3, yCrmTemplate: 3, yCrm: 3, yIso: 3, zzzUI: 2, yAgentKit: 2, yyyUI: 2, yCityLens: 1, xxxUI: 1, yGenshinColor: 1, yPhotos: 1, yArcade: 1, yAnimationPlayground: 1, yPlotter: 1.</desc>
   <rect width="1200" height="940" rx="18" fill="#0c0c0f"/>
   <rect x="0.75" y="0.75" width="1198.5" height="938.5" rx="17.25" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
 
   <text x="56" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="24" font-weight="600" fill="#fafafa">Shipping cadence</text>
-  <text x="1144" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#8a8a93">105 releases &#183; last 28 days</text>
+  <text x="1144" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#8a8a93">106 releases &#183; last 28 days</text>
   <line x1="56" y1="62" x2="1144" y2="62" stroke="#ffffff" stroke-opacity="0.08"/>
 
   <line x1="368.0" y1="78" x2="368.0" y2="862" stroke="#ffffff" stroke-opacity="0.06"/>
@@ -52,35 +52,35 @@
   <text x="342" y="302" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">4</text>
 <circle cx="1029.0" cy="296" r="6" fill="#22c55e" fill-opacity="0.9"><title>yBlocks v0.102.17 · 2026-12-22</title></circle><circle cx="1029.0" cy="296" r="6" fill="#22c55e" fill-opacity="0.9"><title>yBlocks v0.102.18 · 2026-12-22</title></circle><circle cx="1057.8" cy="296" r="6" fill="#22c55e" fill-opacity="0.9"><title>yBlocks v0.102.19 · 2026-12-23</title></circle><circle cx="1115.3" cy="296" r="6" fill="#22c55e" fill-opacity="0.9"><title>yBlocks v0.102.20 · 2026-12-25</title></circle>
   <line x1="368" y1="330" x2="1144" y2="330" stroke="#ffffff" stroke-opacity="0.05"/>
-  <circle cx="64" cy="330" r="5" fill="#eab308"/>
-  <text x="80" y="336" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yTemplate</text>
-  <text x="342" y="336" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">3</text>
-<circle cx="1029.0" cy="330" r="6" fill="#eab308" fill-opacity="0.9"><title>yTemplate v0.2.8 · 2026-12-22</title></circle><circle cx="1057.8" cy="330" r="6" fill="#eab308" fill-opacity="0.9"><title>yTemplate v0.2.9 · 2026-12-23</title></circle><circle cx="1115.3" cy="330" r="6" fill="#eab308" fill-opacity="0.9"><title>yTemplate v0.2.10 · 2026-12-25</title></circle>
+  <circle cx="64" cy="330" r="5" fill="#8a8a93"/>
+  <text x="80" y="336" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yCarto</text>
+  <text x="342" y="336" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">4</text>
+<circle cx="1115.3" cy="330" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCarto v0.1.7 · 2026-12-25</title></circle><circle cx="1115.3" cy="330" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCarto v0.1.8 · 2026-12-25</title></circle><circle cx="1115.3" cy="330" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCarto v0.1.9 · 2026-12-25</title></circle><circle cx="1115.3" cy="330" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCarto v0.1.10 · 2026-12-25</title></circle>
   <line x1="368" y1="364" x2="1144" y2="364" stroke="#ffffff" stroke-opacity="0.05"/>
-  <circle cx="64" cy="364" r="5" fill="#14b8a6"/>
-  <text x="80" y="370" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yApis</text>
+  <circle cx="64" cy="364" r="5" fill="#eab308"/>
+  <text x="80" y="370" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yTemplate</text>
   <text x="342" y="370" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">3</text>
-<circle cx="1029.0" cy="364" r="6" fill="#14b8a6" fill-opacity="0.9"><title>yApis v0.2.14 · 2026-12-22</title></circle><circle cx="1057.8" cy="364" r="6" fill="#14b8a6" fill-opacity="0.9"><title>yApis v0.2.15 · 2026-12-23</title></circle><circle cx="1115.3" cy="364" r="6" fill="#14b8a6" fill-opacity="0.9"><title>yApis v0.2.16 · 2026-12-25</title></circle>
+<circle cx="1029.0" cy="364" r="6" fill="#eab308" fill-opacity="0.9"><title>yTemplate v0.2.8 · 2026-12-22</title></circle><circle cx="1057.8" cy="364" r="6" fill="#eab308" fill-opacity="0.9"><title>yTemplate v0.2.9 · 2026-12-23</title></circle><circle cx="1115.3" cy="364" r="6" fill="#eab308" fill-opacity="0.9"><title>yTemplate v0.2.10 · 2026-12-25</title></circle>
   <line x1="368" y1="398" x2="1144" y2="398" stroke="#ffffff" stroke-opacity="0.05"/>
-  <circle cx="64" cy="398" r="5" fill="#8a8a93"/>
-  <text x="80" y="404" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yCrmTemplate</text>
+  <circle cx="64" cy="398" r="5" fill="#14b8a6"/>
+  <text x="80" y="404" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yApis</text>
   <text x="342" y="404" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">3</text>
-<circle cx="1029.0" cy="398" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrmTemplate v0.14.1 · 2026-12-22</title></circle><circle cx="1057.8" cy="398" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrmTemplate v0.14.2 · 2026-12-23</title></circle><circle cx="1115.3" cy="398" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrmTemplate v0.14.3 · 2026-12-25</title></circle>
+<circle cx="1029.0" cy="398" r="6" fill="#14b8a6" fill-opacity="0.9"><title>yApis v0.2.14 · 2026-12-22</title></circle><circle cx="1057.8" cy="398" r="6" fill="#14b8a6" fill-opacity="0.9"><title>yApis v0.2.15 · 2026-12-23</title></circle><circle cx="1115.3" cy="398" r="6" fill="#14b8a6" fill-opacity="0.9"><title>yApis v0.2.16 · 2026-12-25</title></circle>
   <line x1="368" y1="432" x2="1144" y2="432" stroke="#ffffff" stroke-opacity="0.05"/>
   <circle cx="64" cy="432" r="5" fill="#8a8a93"/>
-  <text x="80" y="438" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yCrm</text>
+  <text x="80" y="438" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yCrmTemplate</text>
   <text x="342" y="438" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">3</text>
-<circle cx="1029.0" cy="432" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrm v0.1.14 · 2026-12-22</title></circle><circle cx="1057.8" cy="432" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrm v0.1.15 · 2026-12-23</title></circle><circle cx="1115.3" cy="432" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrm v0.1.16 · 2026-12-25</title></circle>
+<circle cx="1029.0" cy="432" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrmTemplate v0.14.1 · 2026-12-22</title></circle><circle cx="1057.8" cy="432" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrmTemplate v0.14.2 · 2026-12-23</title></circle><circle cx="1115.3" cy="432" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrmTemplate v0.14.3 · 2026-12-25</title></circle>
   <line x1="368" y1="466" x2="1144" y2="466" stroke="#ffffff" stroke-opacity="0.05"/>
   <circle cx="64" cy="466" r="5" fill="#8a8a93"/>
-  <text x="80" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yIso</text>
+  <text x="80" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yCrm</text>
   <text x="342" y="472" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">3</text>
-<circle cx="1115.3" cy="466" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yIso v0.3.5 · 2026-12-25</title></circle><circle cx="1115.3" cy="466" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yIso v0.4.0 · 2026-12-25</title></circle><circle cx="1115.3" cy="466" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yIso v0.4.1 · 2026-12-25</title></circle>
+<circle cx="1029.0" cy="466" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrm v0.1.14 · 2026-12-22</title></circle><circle cx="1057.8" cy="466" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrm v0.1.15 · 2026-12-23</title></circle><circle cx="1115.3" cy="466" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrm v0.1.16 · 2026-12-25</title></circle>
   <line x1="368" y1="500" x2="1144" y2="500" stroke="#ffffff" stroke-opacity="0.05"/>
   <circle cx="64" cy="500" r="5" fill="#8a8a93"/>
-  <text x="80" y="506" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yCarto</text>
+  <text x="80" y="506" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yIso</text>
   <text x="342" y="506" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">3</text>
-<circle cx="1115.3" cy="500" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCarto v0.1.7 · 2026-12-25</title></circle><circle cx="1115.3" cy="500" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCarto v0.1.8 · 2026-12-25</title></circle><circle cx="1115.3" cy="500" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCarto v0.1.9 · 2026-12-25</title></circle>
+<circle cx="1115.3" cy="500" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yIso v0.3.5 · 2026-12-25</title></circle><circle cx="1115.3" cy="500" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yIso v0.4.0 · 2026-12-25</title></circle><circle cx="1115.3" cy="500" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yIso v0.4.1 · 2026-12-25</title></circle>
   <line x1="368" y1="534" x2="1144" y2="534" stroke="#ffffff" stroke-opacity="0.05"/>
   <circle cx="64" cy="534" r="5" fill="#8a8a93"/>
   <text x="80" y="540" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">zzzUI</text>
