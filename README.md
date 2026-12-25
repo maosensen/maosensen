@@ -17,10 +17,10 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## Shipping cadence
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 106 releases across 23 projects in the last 28 days, one lane per project.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 107 releases across 23 projects in the last 28 days, one lane per project.">
 </p>
 
-**106 releases in the last 28 days**, across 23 projects — 758 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**107 releases in the last 28 days**, across 23 projects — 762 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
@@ -35,11 +35,11 @@ Everything below is generated every day from my own monitoring pipeline — the 
 | [xxxUI](https://github.com/maosensen/xxxUI) | `ui` `design-system` `library` | `v0.1.0` | 54 | JavaScript |
 | [yTemplate](https://github.com/maosensen/yTemplate) | `template` `nextjs` | `v0.2.10` | 15 | TypeScript |
 | [yCarto](https://github.com/maosensen/yCarto) | `map` `library` | `v0.1.9` | 14 | TypeScript |
+| [yStage](https://github.com/maosensen/yStage) | `tool` | `v2.20.1` | 13 | TypeScript |
 | [yCrmTemplate](https://github.com/maosensen/yCrmTemplate) | `template` `crm` `nextjs` | `v0.14.3` | 12 | TypeScript |
 | [yBlocks](https://github.com/maosensen/yBlocks) | `ui` `blocks` | `v0.102.20` | 11 | TypeScript |
 | [yCityLens](https://github.com/maosensen/yCityLens) | `three` `map` `film` | `v0.1.1` | 10 | Python |
 | [yApis](https://github.com/maosensen/yApis) | `api` | `v0.2.16` | 9 | TypeScript |
-| [yStage](https://github.com/maosensen/yStage) | `tool` | `v2.20.0` | 9 | TypeScript |
 | [yCrm](https://github.com/maosensen/yCrm) | `crm` `nextjs` `backend` | `v0.1.16` | 9 | TypeScript |
 | [yAgentKit](https://github.com/maosensen/yAgentKit) | `agent` `nextjs` | `v0.1.5` | 8 | TypeScript |
 | [zzzUI](https://github.com/maosensen/zzzUI) | `ui` `design-system` `nextjs` | `v0.3.1` | 7 | TypeScript |
