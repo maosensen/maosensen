@@ -17,16 +17,16 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## Shipping cadence
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 107 releases across 23 projects in the last 28 days, one lane per project.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 108 releases across 23 projects in the last 28 days, one lane per project.">
 </p>
 
-**107 releases in the last 28 days**, across 23 projects — 122 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**108 releases in the last 28 days**, across 23 projects — 125 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
 | Project | Tags | Latest | Commits 7d | Main language |
 |---|---|---|---|---|
-| [yIso](https://github.com/maosensen/yIso) | `film` `three` `library` | `v0.4.1` | 98 | TypeScript |
+| [yIso](https://github.com/maosensen/yIso) | `film` `three` `library` | `v0.4.2` | 101 | TypeScript |
 | [yCarto](https://github.com/maosensen/yCarto) | `map` `library` | `v0.1.11` | 24 | TypeScript |
 
 ## What it's made of
