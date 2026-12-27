@@ -17,10 +17,10 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## Shipping cadence
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 110 releases across 23 projects in the last 28 days, one lane per project.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 111 releases across 23 projects in the last 28 days, one lane per project.">
 </p>
 
-**110 releases in the last 28 days**, across 23 projects — 730 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**111 releases in the last 28 days**, across 23 projects — 733 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
@@ -37,9 +37,9 @@ Everything below is generated every day from my own monitoring pipeline — the 
 | [yTemplate](https://github.com/maosensen/yTemplate) | `template` `nextjs` | `v0.2.10` | 14 | TypeScript |
 | [yCrmTemplate](https://github.com/maosensen/yCrmTemplate) | `template` `crm` `nextjs` | `v0.14.3` | 11 | TypeScript |
 | [yBlocks](https://github.com/maosensen/yBlocks) | `ui` `blocks` | `v0.102.20` | 10 | TypeScript |
+| [yStage](https://github.com/maosensen/yStage) | `tool` | `v2.20.2` | 10 | TypeScript |
 | [yApis](https://github.com/maosensen/yApis) | `api` | `v0.2.16` | 8 | TypeScript |
 | [yCrm](https://github.com/maosensen/yCrm) | `crm` `nextjs` `backend` | `v0.1.16` | 8 | TypeScript |
-| [yStage](https://github.com/maosensen/yStage) | `tool` | `v2.20.1` | 7 | TypeScript |
 | [yAgentKit](https://github.com/maosensen/yAgentKit) | `agent` `nextjs` | `v0.1.5` | 7 | TypeScript |
 | [yCityLens](https://github.com/maosensen/yCityLens) | `three` `map` `film` | `v0.2.0` | 4 | Python |
 | [zzzUI](https://github.com/maosensen/zzzUI) | `ui` `design-system` `nextjs` | `v0.3.1` | 4 | TypeScript |
