@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 940" role="img" aria-labelledby="tt td">
-  <title id="tt">Release timeline — 112 releases in 28 days</title>
-  <desc id="td">One horizontal lane per project, ordered by release count. Each dot is a published release, positioned by date across the last 28 days. yCollections: 18, yCanon: 16, yLookbook: 12, yPulse: 10, yTies: 9, yStage: 6, yCarto: 6, yBlocks: 4, yIso: 4, yTemplate: 3, yApis: 3, yCrmTemplate: 3, yCrm: 3, zzzUI: 2, yCityLens: 2, yAgentKit: 2, yyyUI: 2, yAnimationPlayground: 2, xxxUI: 1, yGenshinColor: 1, yPhotos: 1, yArcade: 1, yPlotter: 1.</desc>
-  <rect width="1200" height="940" rx="18" fill="#0c0c0f"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="938.5" rx="17.25" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 974" role="img" aria-labelledby="tt td">
+  <title id="tt">Release timeline — 113 releases in 28 days</title>
+  <desc id="td">One horizontal lane per project, ordered by release count. Each dot is a published release, positioned by date across the last 28 days. yCollections: 18, yCanon: 16, yLookbook: 12, yPulse: 10, yTies: 9, yStage: 6, yCarto: 6, yBlocks: 4, yIso: 4, yTemplate: 3, yApis: 3, yCrmTemplate: 3, yCrm: 3, zzzUI: 2, yCityLens: 2, yAgentKit: 2, yyyUI: 2, yAnimationPlayground: 2, xxxUI: 1, yGenshinColor: 1, yPhotos: 1, yArcade: 1, yPlotter: 1, yIcon: 1.</desc>
+  <rect width="1200" height="974" rx="18" fill="#0c0c0f"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="972.5" rx="17.25" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
 
   <text x="56" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="24" font-weight="600" fill="#fafafa">Shipping cadence</text>
-  <text x="1144" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#8a8a93">112 releases &#183; last 28 days</text>
+  <text x="1144" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#8a8a93">113 releases &#183; last 28 days</text>
   <line x1="56" y1="62" x2="1144" y2="62" stroke="#ffffff" stroke-opacity="0.08"/>
 
-  <line x1="368.0" y1="78" x2="368.0" y2="862" stroke="#ffffff" stroke-opacity="0.06"/>
+  <line x1="368.0" y1="78" x2="368.0" y2="896" stroke="#ffffff" stroke-opacity="0.06"/>
   <text x="368.0" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#6e6e77">11-30</text>
-  <line x1="569.2" y1="78" x2="569.2" y2="862" stroke="#ffffff" stroke-opacity="0.06"/>
+  <line x1="569.2" y1="78" x2="569.2" y2="896" stroke="#ffffff" stroke-opacity="0.06"/>
   <text x="569.2" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#6e6e77">12-07</text>
-  <line x1="770.4" y1="78" x2="770.4" y2="862" stroke="#ffffff" stroke-opacity="0.06"/>
+  <line x1="770.4" y1="78" x2="770.4" y2="896" stroke="#ffffff" stroke-opacity="0.06"/>
   <text x="770.4" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#6e6e77">12-14</text>
-  <line x1="971.6" y1="78" x2="971.6" y2="862" stroke="#ffffff" stroke-opacity="0.06"/>
+  <line x1="971.6" y1="78" x2="971.6" y2="896" stroke="#ffffff" stroke-opacity="0.06"/>
   <text x="971.6" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#6e6e77">12-21</text>
   <line x1="368" y1="92" x2="1144" y2="92" stroke="#ffffff" stroke-opacity="0.05"/>
   <circle cx="64" cy="92" r="5" fill="#8a8a93"/>
@@ -131,6 +131,11 @@
   <text x="80" y="846" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yPlotter</text>
   <text x="342" y="846" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">1</text>
 <circle cx="1086.5" cy="840" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yPlotter v0.2.5 · 2026-12-25</title></circle>
+  <line x1="368" y1="874" x2="1144" y2="874" stroke="#ffffff" stroke-opacity="0.05"/>
+  <circle cx="64" cy="874" r="5" fill="#0ea5e9"/>
+  <text x="80" y="880" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yIcon</text>
+  <text x="342" y="880" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">1</text>
+<circle cx="1144.0" cy="874" r="6" fill="#0ea5e9" fill-opacity="0.9"><title>yIcon v3.2.8 · 2026-12-27</title></circle>
 
-  <text x="56" y="916" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#6e6e77">one dot = one published release &#183; lane order by count &#183; hue matches the project across every surface</text>
+  <text x="56" y="950" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#6e6e77">one dot = one published release &#183; lane order by count &#183; hue matches the project across every surface</text>
 </svg>
