@@ -17,10 +17,10 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## Shipping cadence
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 122 releases across 25 projects in the last 28 days, one lane per project.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 123 releases across 25 projects in the last 28 days, one lane per project.">
 </p>
 
-**122 releases in the last 28 days**, across 25 projects — 759 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**123 releases in the last 28 days**, across 25 projects — 761 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
@@ -33,7 +33,7 @@ Everything below is generated every day from my own monitoring pipeline — the 
 | [yCollections](https://github.com/maosensen/yCollections) | `tool` `knowledge` | `v0.2.12` | 56 | TypeScript |
 | [yyyUI](https://github.com/maosensen/yyyUI) | `ui` `design-system` `nextjs` | `v0.3.1` | 54 | TypeScript |
 | [xxxUI](https://github.com/maosensen/xxxUI) | `ui` `design-system` `library` | `v0.1.0` | 54 | JavaScript |
-| [yCarto](https://github.com/maosensen/yCarto) | `map` `library` | `v0.1.12` | 26 | TypeScript |
+| [yCarto](https://github.com/maosensen/yCarto) | `map` `library` | `v0.1.13` | 28 | TypeScript |
 | [yTemplate](https://github.com/maosensen/yTemplate) | `template` `nextjs` | `v0.2.10` | 14 | TypeScript |
 | [yCrmTemplate](https://github.com/maosensen/yCrmTemplate) | `template` `crm` `nextjs` | `v0.14.3` | 11 | TypeScript |
 | [yBlocks](https://github.com/maosensen/yBlocks) | `ui` `blocks` | `v0.102.20` | 10 | TypeScript |
