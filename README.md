@@ -17,10 +17,10 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## Shipping cadence
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 125 releases across 25 projects in the last 28 days, one lane per project.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 126 releases across 25 projects in the last 28 days, one lane per project.">
 </p>
 
-**125 releases in the last 28 days**, across 25 projects — 760 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**126 releases in the last 28 days**, across 25 projects — 766 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
@@ -38,6 +38,7 @@ Everything below is generated every day from my own monitoring pipeline — the 
 | [yCrmTemplate](https://github.com/maosensen/yCrmTemplate) | `template` `crm` `nextjs` | `v0.14.3` | 11 | TypeScript |
 | [yBlocks](https://github.com/maosensen/yBlocks) | `ui` `blocks` | `v0.102.20` | 10 | TypeScript |
 | [yStage](https://github.com/maosensen/yStage) | `tool` | `v2.20.2` | 10 | TypeScript |
+| [yCityLens](https://github.com/maosensen/yCityLens) | `three` `map` `film` | `v0.3.0` | 10 | Python |
 | [yApis](https://github.com/maosensen/yApis) | `api` | `v0.2.16` | 8 | TypeScript |
 | [yCrm](https://github.com/maosensen/yCrm) | `crm` `nextjs` `backend` | `v0.1.16` | 8 | TypeScript |
 | [yAgentKit](https://github.com/maosensen/yAgentKit) | `agent` `nextjs` | `v0.1.5` | 7 | TypeScript |
@@ -48,7 +49,6 @@ Everything below is generated every day from my own monitoring pipeline — the 
 | [yGenshinColor](https://github.com/maosensen/yGenshinColor) | `tool` `color` | `v0.20.3` | 4 | TypeScript |
 | [yPhotos](https://github.com/maosensen/yPhotos) | `web` `photos` | `v0.1.12` | 4 | TypeScript |
 | [yArcade](https://github.com/maosensen/yArcade) | `game` `three` `library` | `v0.1.5` | 4 | TypeScript |
-| [yCityLens](https://github.com/maosensen/yCityLens) | `three` `map` `film` | `v0.2.0` | 4 | Python |
 | [yAtlas](https://github.com/maosensen/yAtlas) | `film` `math` `playground` | `v0.1.36` | 2 | TypeScript |
 | [yTies](https://github.com/maosensen/yTies) | `game` `content` | `v0.1.125` | 2 | TypeScript |
 | [yAssets](https://github.com/maosensen/yAssets) | `desktop` `tauri` | `v0.1.38` | 0 | TypeScript |
