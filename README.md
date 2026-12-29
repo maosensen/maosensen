@@ -17,10 +17,10 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## Shipping cadence
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 124 releases across 25 projects in the last 28 days, one lane per project.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 125 releases across 25 projects in the last 28 days, one lane per project.">
 </p>
 
-**124 releases in the last 28 days**, across 25 projects — 623 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**125 releases in the last 28 days**, across 25 projects — 625 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
@@ -33,12 +33,12 @@ Everything below is generated every day from my own monitoring pipeline — the 
 | [yyyUI](https://github.com/maosensen/yyyUI) | `ui` `design-system` `nextjs` | `v0.3.1` | 30 | TypeScript |
 | [yCollections](https://github.com/maosensen/yCollections) | `tool` `knowledge` | `v0.2.12` | 28 | TypeScript |
 | [yCarto](https://github.com/maosensen/yCarto) | `map` `library` | `v0.1.13` | 28 | TypeScript |
+| [yCityLens](https://github.com/maosensen/yCityLens) | `three` `map` `film` | `v0.3.1` | 12 | Python |
 | [yCrmTemplate](https://github.com/maosensen/yCrmTemplate) | `template` `crm` `nextjs` | `v0.14.3` | 11 | TypeScript |
 | [xxxUI](https://github.com/maosensen/xxxUI) | `ui` `design-system` `library` | `v0.1.0` | 11 | JavaScript |
 | [yTemplate](https://github.com/maosensen/yTemplate) | `template` `nextjs` | `v0.2.10` | 10 | TypeScript |
 | [yBlocks](https://github.com/maosensen/yBlocks) | `ui` `blocks` | `v0.102.20` | 10 | TypeScript |
 | [yStage](https://github.com/maosensen/yStage) | `tool` | `v2.20.2` | 10 | TypeScript |
-| [yCityLens](https://github.com/maosensen/yCityLens) | `three` `map` `film` | `v0.3.0` | 10 | Python |
 | [yApis](https://github.com/maosensen/yApis) | `api` | `v0.2.16` | 8 | TypeScript |
 | [yCrm](https://github.com/maosensen/yCrm) | `crm` `nextjs` `backend` | `v0.1.16` | 8 | TypeScript |
 | [yAgentKit](https://github.com/maosensen/yAgentKit) | `agent` `nextjs` | `v0.1.5` | 7 | TypeScript |
