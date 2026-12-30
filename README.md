@@ -17,10 +17,10 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## Shipping cadence
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 126 releases across 26 projects in the last 28 days, one lane per project.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 127 releases across 26 projects in the last 28 days, one lane per project.">
 </p>
 
-**126 releases in the last 28 days**, across 26 projects — 503 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**127 releases in the last 28 days**, across 26 projects — 541 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
@@ -30,6 +30,7 @@ Everything below is generated every day from my own monitoring pipeline — the 
 | [yPulse](https://github.com/maosensen/yPulse) | `meta` `pipeline` | `v0.5.77` | 73 | TypeScript |
 | [yCanon](https://github.com/maosensen/yCanon) | `game` `tool` | `v0.2.0` | 62 | TypeScript |
 | [yLookbook](https://github.com/maosensen/yLookbook) | `ui` `looks` | `v0.3.7` | 42 | TypeScript |
+| [yAgentKit](https://github.com/maosensen/yAgentKit) | `agent` `nextjs` | `v0.1.6` | 38 | TypeScript |
 | [yCarto](https://github.com/maosensen/yCarto) | `map` `library` | `v0.1.13` | 28 | TypeScript |
 | [ytools](https://github.com/maosensen/ytools) | `tools` | `v0.2.0` | 20 | TypeScript |
 | [yCollections](https://github.com/maosensen/yCollections) | `tool` `knowledge` | `v0.2.12` | 19 | TypeScript |
@@ -60,12 +61,11 @@ Everything below is generated every day from my own monitoring pipeline — the 
 | [yMotion](https://github.com/maosensen/yMotion) | `video` `motion` | `v0.3.0` | 0 | HTML |
 | [yListen](https://github.com/maosensen/yListen) | `desktop` `swift` `macos` | `v0.1.2` | 0 | Swift |
 | [yIsobath](https://github.com/maosensen/yIsobath) | `desktop` `tauri` | `v0.1.1` | 0 | TypeScript |
-| [yAgentKit](https://github.com/maosensen/yAgentKit) | `agent` `nextjs` | `v0.1.5` | 0 | TypeScript |
 
 ## What it's made of
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/stack.svg" width="100%" alt="Language composition across the matrix, TypeScript at 79.6 percent, with the technology tags used across the projects.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/stack.svg" width="100%" alt="Language composition across the matrix, TypeScript at 79.5 percent, with the technology tags used across the projects.">
 </p>
 
 ## On the bench right now
