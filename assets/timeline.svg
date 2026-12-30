@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1042" role="img" aria-labelledby="tt td">
-  <title id="tt">Release timeline — 127 releases in 28 days</title>
-  <desc id="td">One horizontal lane per project, ordered by release count. Each dot is a published release, positioned by date across the last 28 days. yCollections: 18, yCanon: 16, yLookbook: 12, yPulse: 10, yIso: 8, yCarto: 7, yTies: 6, yStage: 6, yCityLens: 5, yBlocks: 4, zzzUI: 3, yTemplate: 3, yApis: 3, yCrmTemplate: 3, yAgentKit: 3, yCrm: 3, yyyUI: 2, yGenshinColor: 2, yPhotos: 2, yArcade: 2, yAnimationPlayground: 2, yPlotter: 2, yIcon: 2, xxxUI: 1, yAtlas: 1, ytools: 1.</desc>
+  <title id="tt">Release timeline — 128 releases in 28 days</title>
+  <desc id="td">One horizontal lane per project, ordered by release count. Each dot is a published release, positioned by date across the last 28 days. yCollections: 18, yCanon: 16, yLookbook: 12, yPulse: 10, yIso: 8, yCarto: 7, yTies: 6, yStage: 6, yCityLens: 5, yBlocks: 4, zzzUI: 3, yTemplate: 3, yApis: 3, yCrmTemplate: 3, yAgentKit: 3, yCrm: 3, yAnimationPlayground: 3, yyyUI: 2, yGenshinColor: 2, yPhotos: 2, yArcade: 2, yPlotter: 2, yIcon: 2, xxxUI: 1, yAtlas: 1, ytools: 1.</desc>
   <rect width="1200" height="1042" rx="18" fill="#0c0c0f"/>
   <rect x="0.75" y="0.75" width="1198.5" height="1040.5" rx="17.25" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
 
   <text x="56" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="24" font-weight="600" fill="#fafafa">Shipping cadence</text>
-  <text x="1144" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#8a8a93">127 releases &#183; last 28 days</text>
+  <text x="1144" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#8a8a93">128 releases &#183; last 28 days</text>
   <line x1="56" y1="62" x2="1144" y2="62" stroke="#ffffff" stroke-opacity="0.08"/>
 
   <line x1="368.0" y1="78" x2="368.0" y2="964" stroke="#ffffff" stroke-opacity="0.06"/>
@@ -97,30 +97,30 @@
   <text x="342" y="608" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">3</text>
 <circle cx="914.1" cy="602" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrm v0.1.14 · 2026-12-22</title></circle><circle cx="942.8" cy="602" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrm v0.1.15 · 2026-12-23</title></circle><circle cx="1000.3" cy="602" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yCrm v0.1.16 · 2026-12-25</title></circle>
   <line x1="368" y1="636" x2="1144" y2="636" stroke="#ffffff" stroke-opacity="0.05"/>
-  <circle cx="64" cy="636" r="5" fill="#8a8a93"/>
-  <text x="80" y="642" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yyyUI</text>
-  <text x="342" y="642" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">2</text>
-<circle cx="942.8" cy="636" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yyyUI v0.3.0 · 2026-12-23</title></circle><circle cx="1000.3" cy="636" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yyyUI v0.3.1 · 2026-12-25</title></circle>
+  <circle cx="64" cy="636" r="5" fill="#d946ef"/>
+  <text x="80" y="642" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yAnimationPlayground</text>
+  <text x="342" y="642" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">3</text>
+<circle cx="1000.3" cy="636" r="6" fill="#d946ef" fill-opacity="0.9"><title>yAnimationPlayground v0.8.53 · 2026-12-25</title></circle><circle cx="1057.8" cy="636" r="6" fill="#d946ef" fill-opacity="0.9"><title>yAnimationPlayground v0.8.54 · 2026-12-27</title></circle><circle cx="1144.0" cy="636" r="6" fill="#d946ef" fill-opacity="0.9"><title>yAnimationPlayground v0.8.55 · 2026-12-30</title></circle>
   <line x1="368" y1="670" x2="1144" y2="670" stroke="#ffffff" stroke-opacity="0.05"/>
-  <circle cx="64" cy="670" r="5" fill="#3b82f6"/>
-  <text x="80" y="676" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yGenshinColor</text>
+  <circle cx="64" cy="670" r="5" fill="#8a8a93"/>
+  <text x="80" y="676" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yyyUI</text>
   <text x="342" y="676" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">2</text>
-<circle cx="1000.3" cy="670" r="6" fill="#3b82f6" fill-opacity="0.9"><title>yGenshinColor v0.20.2 · 2026-12-25</title></circle><circle cx="1057.8" cy="670" r="6" fill="#3b82f6" fill-opacity="0.9"><title>yGenshinColor v0.20.3 · 2026-12-27</title></circle>
+<circle cx="942.8" cy="670" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yyyUI v0.3.0 · 2026-12-23</title></circle><circle cx="1000.3" cy="670" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yyyUI v0.3.1 · 2026-12-25</title></circle>
   <line x1="368" y1="704" x2="1144" y2="704" stroke="#ffffff" stroke-opacity="0.05"/>
-  <circle cx="64" cy="704" r="5" fill="#f43f5e"/>
-  <text x="80" y="710" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yPhotos</text>
+  <circle cx="64" cy="704" r="5" fill="#3b82f6"/>
+  <text x="80" y="710" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yGenshinColor</text>
   <text x="342" y="710" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">2</text>
-<circle cx="1000.3" cy="704" r="6" fill="#f43f5e" fill-opacity="0.9"><title>yPhotos v0.1.11 · 2026-12-25</title></circle><circle cx="1057.8" cy="704" r="6" fill="#f43f5e" fill-opacity="0.9"><title>yPhotos v0.1.12 · 2026-12-27</title></circle>
+<circle cx="1000.3" cy="704" r="6" fill="#3b82f6" fill-opacity="0.9"><title>yGenshinColor v0.20.2 · 2026-12-25</title></circle><circle cx="1057.8" cy="704" r="6" fill="#3b82f6" fill-opacity="0.9"><title>yGenshinColor v0.20.3 · 2026-12-27</title></circle>
   <line x1="368" y1="738" x2="1144" y2="738" stroke="#ffffff" stroke-opacity="0.05"/>
-  <circle cx="64" cy="738" r="5" fill="#8a8a93"/>
-  <text x="80" y="744" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yArcade</text>
+  <circle cx="64" cy="738" r="5" fill="#f43f5e"/>
+  <text x="80" y="744" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yPhotos</text>
   <text x="342" y="744" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">2</text>
-<circle cx="1000.3" cy="738" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yArcade v0.1.4 · 2026-12-25</title></circle><circle cx="1057.8" cy="738" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yArcade v0.1.5 · 2026-12-27</title></circle>
+<circle cx="1000.3" cy="738" r="6" fill="#f43f5e" fill-opacity="0.9"><title>yPhotos v0.1.11 · 2026-12-25</title></circle><circle cx="1057.8" cy="738" r="6" fill="#f43f5e" fill-opacity="0.9"><title>yPhotos v0.1.12 · 2026-12-27</title></circle>
   <line x1="368" y1="772" x2="1144" y2="772" stroke="#ffffff" stroke-opacity="0.05"/>
-  <circle cx="64" cy="772" r="5" fill="#d946ef"/>
-  <text x="80" y="778" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yAnimationPlayground</text>
+  <circle cx="64" cy="772" r="5" fill="#8a8a93"/>
+  <text x="80" y="778" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yArcade</text>
   <text x="342" y="778" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#fafafa">2</text>
-<circle cx="1000.3" cy="772" r="6" fill="#d946ef" fill-opacity="0.9"><title>yAnimationPlayground v0.8.53 · 2026-12-25</title></circle><circle cx="1057.8" cy="772" r="6" fill="#d946ef" fill-opacity="0.9"><title>yAnimationPlayground v0.8.54 · 2026-12-27</title></circle>
+<circle cx="1000.3" cy="772" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yArcade v0.1.4 · 2026-12-25</title></circle><circle cx="1057.8" cy="772" r="6" fill="#8a8a93" fill-opacity="0.9"><title>yArcade v0.1.5 · 2026-12-27</title></circle>
   <line x1="368" y1="806" x2="1144" y2="806" stroke="#ffffff" stroke-opacity="0.05"/>
   <circle cx="64" cy="806" r="5" fill="#8a8a93"/>
   <text x="80" y="812" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" fill="#e6e6ea">yPlotter</text>

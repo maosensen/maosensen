@@ -17,10 +17,10 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## Shipping cadence
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 127 releases across 26 projects in the last 28 days, one lane per project.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 128 releases across 26 projects in the last 28 days, one lane per project.">
 </p>
 
-**127 releases in the last 28 days**, across 26 projects — 541 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**128 releases in the last 28 days**, across 26 projects — 585 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
@@ -29,6 +29,7 @@ Everything below is generated every day from my own monitoring pipeline — the 
 | [yIso](https://github.com/maosensen/yIso) | `film` `three` `library` | `v0.7.0` | 158 | TypeScript |
 | [yPulse](https://github.com/maosensen/yPulse) | `meta` `pipeline` | `v0.5.77` | 73 | TypeScript |
 | [yCanon](https://github.com/maosensen/yCanon) | `game` `tool` | `v0.2.0` | 62 | TypeScript |
+| [yAnimationPlayground](https://github.com/maosensen/yAnimationPlayground) | `playground` `animation` | `v0.8.55` | 50 | TypeScript |
 | [yLookbook](https://github.com/maosensen/yLookbook) | `ui` `looks` | `v0.3.7` | 42 | TypeScript |
 | [yAgentKit](https://github.com/maosensen/yAgentKit) | `agent` `nextjs` | `v0.1.6` | 38 | TypeScript |
 | [yCarto](https://github.com/maosensen/yCarto) | `map` `library` | `v0.1.13` | 28 | TypeScript |
@@ -39,7 +40,6 @@ Everything below is generated every day from my own monitoring pipeline — the 
 | [yStage](https://github.com/maosensen/yStage) | `tool` | `v2.20.2` | 10 | TypeScript |
 | [xxxUI](https://github.com/maosensen/xxxUI) | `ui` `design-system` `library` | `v0.1.0` | 8 | JavaScript |
 | [yIcon](https://github.com/maosensen/yIcon) | `ui` `icons` | `v3.3.0` | 6 | TypeScript |
-| [yAnimationPlayground](https://github.com/maosensen/yAnimationPlayground) | `playground` `animation` | `v0.8.54` | 6 | TypeScript |
 | [zzzUI](https://github.com/maosensen/zzzUI) | `ui` `design-system` `nextjs` | `v0.3.2` | 6 | TypeScript |
 | [yPhotos](https://github.com/maosensen/yPhotos) | `web` `photos` | `v0.1.12` | 5 | TypeScript |
 | [yPlotter](https://github.com/maosensen/yPlotter) | `film` `library` | `v0.2.6` | 5 | TypeScript |
