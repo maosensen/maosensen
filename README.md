@@ -17,16 +17,16 @@ Everything below is generated every day from my own monitoring pipeline — the 
 ## Shipping cadence
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 124 releases across 25 projects in the last 28 days, one lane per project.">
+  <img src="https://raw.githubusercontent.com/maosensen/maosensen/main/assets/timeline.svg" width="100%" alt="Release timeline: 125 releases across 25 projects in the last 28 days, one lane per project.">
 </p>
 
-**124 releases in the last 28 days**, across 25 projects — 467 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
+**125 releases in the last 28 days**, across 25 projects — 483 commits in the last 7. Every one of these is a real tagged release with a changelog, not a version bump.
 
 ## The matrix
 
 | Project | Tags | Latest | Commits 7d | Main language |
 |---|---|---|---|---|
-| [yIso](https://github.com/maosensen/yIso) | `film` `three` `library` | `v0.6.0` | 142 | TypeScript |
+| [yIso](https://github.com/maosensen/yIso) | `film` `three` `library` | `v0.7.0` | 158 | TypeScript |
 | [yPulse](https://github.com/maosensen/yPulse) | `meta` `pipeline` | `v0.5.77` | 73 | TypeScript |
 | [yCanon](https://github.com/maosensen/yCanon) | `game` `tool` | `v0.2.0` | 62 | TypeScript |
 | [yLookbook](https://github.com/maosensen/yLookbook) | `ui` `looks` | `v0.3.7` | 42 | TypeScript |
